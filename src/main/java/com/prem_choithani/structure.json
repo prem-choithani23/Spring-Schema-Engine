@@ -1,0 +1,126 @@
+{
+  "entities": [
+    {
+      "name": "Student",
+      "table": {
+        "name": "students",
+        "columns": [
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "email", "type": "VARCHAR", "size": 320, "constraints": ["NOT NULL", "UNIQUE"] },
+          { "name": "created_at", "type": "TIMESTAMP", "constraints": ["NOT NULL"] }
+        ]
+      }
+    },
+
+    {
+      "name": "StudentProfile",
+      "table": {
+        "name": "student_profiles",
+        "columns": [
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY", "UNIQUE"] },
+          { "name": "first_name", "type": "VARCHAR", "size": 100 },
+          { "name": "last_name", "type": "VARCHAR", "size": 100 },
+          { "name": "date_of_birth", "type": "DATE" }
+        ]
+      }
+    },
+
+    {
+      "name": "Department",
+      "table": {
+        "name": "departments",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL", "UNIQUE"] }
+        ]
+      }
+    },
+
+    {
+      "name": "Instructor",
+      "table": {
+        "name": "instructors",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "email", "type": "VARCHAR", "size": 320, "constraints": ["NOT NULL", "UNIQUE"] }
+        ]
+      }
+    },
+
+    {
+      "name": "Course",
+      "table": {
+        "name": "courses",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "department_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "instructor_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "course_name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL"] }
+        ]
+      }
+    },
+
+    {
+      "name": "Assignment",
+      "table": {
+        "name": "assignments",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "title", "type": "VARCHAR", "size": 200, "constraints": ["NOT NULL"] },
+          { "name": "due_date", "type": "DATE" }
+        ]
+      }
+    },
+
+    {
+      "name": "Exam",
+      "table": {
+        "name": "exams",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "exam_date", "type": "DATE", "constraints": ["NOT NULL"] }
+        ]
+      }
+    },
+
+    {
+      "name": "Enrollment",
+      "table": {
+        "isJoiningTables": true,
+        "name": "course_student",
+        "columns": [
+          { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "enrolled_at", "type": "TIMESTAMP", "constraints": ["NOT NULL"] }
+        ]
+      }
+    },
+
+    {
+      "name": "Club",
+      "table": {
+        "name": "clubs",
+        "columns": [
+          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "club_name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL", "UNIQUE"] }
+        ]
+      }
+    },
+
+    {
+      "name": "ClubMembership",
+      "table": {
+        "isJoiningTables": true,
+        "name": "student_club",
+        "columns": [
+          { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "club_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "joined_at", "type": "DATE", "constraints": ["NOT NULL"] }
+        ]
+      }
+    }
+  ]
+}
