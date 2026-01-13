@@ -18,10 +18,11 @@
         "name": "student_profiles",
         "columns": [
           { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
-          { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY", "UNIQUE"] },
+
           { "name": "first_name", "type": "VARCHAR", "size": 100 },
           { "name": "last_name", "type": "VARCHAR", "size": 100 },
-          { "name": "date_of_birth", "type": "DATE" }
+          { "name": "date_of_birth", "type": "DATE" },
+          { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY", "UNIQUE"] }
         ]
       }
     },
@@ -31,7 +32,7 @@
       "table": {
         "name": "departments",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL", "UNIQUE"] }
         ]
       }
@@ -42,7 +43,7 @@
       "table": {
         "name": "instructors",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "email", "type": "VARCHAR", "size": 320, "constraints": ["NOT NULL", "UNIQUE"] }
         ]
       }
@@ -53,7 +54,7 @@
       "table": {
         "name": "courses",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "department_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "instructor_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "course_name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL"] }
@@ -66,7 +67,7 @@
       "table": {
         "name": "assignments",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "title", "type": "VARCHAR", "size": 200, "constraints": ["NOT NULL"] },
           { "name": "due_date", "type": "DATE" }
@@ -79,7 +80,7 @@
       "table": {
         "name": "exams",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "exam_date", "type": "DATE", "constraints": ["NOT NULL"] }
         ]
@@ -93,7 +94,7 @@
         "name": "course_student",
         "columns": [
           { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
-          { "name": "course_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "course_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "enrolled_at", "type": "TIMESTAMP", "constraints": ["NOT NULL"] }
         ]
       }
@@ -104,7 +105,7 @@
       "table": {
         "name": "clubs",
         "columns": [
-          { "name": "id", "type": "INT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
+          { "name": "id", "type": "BIGINT", "constraints": ["PRIMARY KEY", "AUTO INCREMENT"] },
           { "name": "club_name", "type": "VARCHAR", "size": 150, "constraints": ["NOT NULL", "UNIQUE"] }
         ]
       }
@@ -117,7 +118,7 @@
         "name": "student_club",
         "columns": [
           { "name": "student_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
-          { "name": "club_id", "type": "INT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
+          { "name": "club_id", "type": "BIGINT", "constraints": ["NOT NULL", "FOREIGN KEY"] },
           { "name": "joined_at", "type": "DATE", "constraints": ["NOT NULL"] }
         ]
       }
