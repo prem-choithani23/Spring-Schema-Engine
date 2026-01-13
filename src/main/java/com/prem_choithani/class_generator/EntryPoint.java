@@ -481,9 +481,6 @@ public class EntryPoint {
                class1 = NamingUtils.dbNameToClassName(class1);
                class2 = NamingUtils.dbNameToClassName(class2);
 
-               System.out.println(class1);
-               System.out.println(class2);
-
                ReverseMapper rm = new ReverseMapper(class1, class2);
                manyToManyRemaining.add(rm);
                continue;
