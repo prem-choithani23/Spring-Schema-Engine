@@ -1,6 +1,5 @@
-package com.prem_choithani.query_generator;
+package com.prem_choithani.generator.query;
 
-import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
 

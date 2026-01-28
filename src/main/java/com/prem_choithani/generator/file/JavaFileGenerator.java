@@ -1,8 +1,8 @@
-package com.prem_choithani.file_generator;
+package com.prem_choithani.generator.file;
 
-import com.prem_choithani.annotation.Annotation;
-import com.prem_choithani.annotation.Attribute;
-import com.prem_choithani.class_generator.*;
+import com.prem_choithani.generator.annotation.Annotation;
+import com.prem_choithani.generator.annotation.Attribute;
+import com.prem_choithani.generator.clazz.*;
 
 import java.io.File;
 import java.io.IOException;
