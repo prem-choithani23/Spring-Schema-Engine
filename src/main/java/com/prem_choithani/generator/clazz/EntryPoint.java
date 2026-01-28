@@ -1,14 +1,12 @@
-package com.prem_choithani.class_generator;
+package com.prem_choithani.generator.clazz;
 
-import com.fasterxml.jackson.databind.introspect.AnnotatedParameter;
-import com.prem_choithani.annotation.Annotation;
-import com.prem_choithani.annotation.AnnotationName;
-import com.prem_choithani.annotation.Attribute;
-import com.prem_choithani.file_generator.Indent;
+import com.prem_choithani.generator.annotation.Annotation;
+import com.prem_choithani.generator.annotation.AnnotationName;
+import com.prem_choithani.generator.annotation.Attribute;
+import com.prem_choithani.generator.file.Indent;
 import com.prem_choithani.parser.*;
 
 import java.util.*;
-import java.util.concurrent.locks.ReentrantLock;
 
 
 public class EntryPoint {

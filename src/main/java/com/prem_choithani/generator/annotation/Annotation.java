@@ -1,7 +1,5 @@
-package com.prem_choithani.annotation;
+package com.prem_choithani.generator.annotation;
 
-import java.util.HashMap;
-import java.util.Map;
 import java.util.*;
 
 public class Annotation {

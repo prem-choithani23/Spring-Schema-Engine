@@ -1,4 +1,4 @@
-package com.prem_choithani.file_generator;
+package com.prem_choithani.generator.file;
 
 public class Indent {
 

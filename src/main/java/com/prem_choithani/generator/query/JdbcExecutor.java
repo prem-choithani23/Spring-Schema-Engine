@@ -1,4 +1,4 @@
-package com.prem_choithani.query_generator;
+package com.prem_choithani.generator.query;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

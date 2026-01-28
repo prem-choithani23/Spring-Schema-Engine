@@ -1,6 +1,5 @@
-package com.prem_choithani.query_generator;
+package com.prem_choithani.generator.query;
 
-import com.prem_choithani.class_generator.EntityClass;
 import com.prem_choithani.parser.*;
 
 import java.util.*;

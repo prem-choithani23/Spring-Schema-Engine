@@ -1,4 +1,4 @@
-package com.prem_choithani.class_generator;
+package com.prem_choithani.generator.clazz;
 
 import java.util.*;
 

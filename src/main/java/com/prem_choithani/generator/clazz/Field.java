@@ -1,8 +1,8 @@
-package com.prem_choithani.class_generator;
+package com.prem_choithani.generator.clazz;
 
 import java.util.ArrayList;
 import java.util.List;
-import com.prem_choithani.annotation.Annotation;
+import com.prem_choithani.generator.annotation.Annotation;
 
 public class Field {
     private String name;

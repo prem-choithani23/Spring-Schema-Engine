@@ -1,4 +1,4 @@
-package com.prem_choithani.annotation;
+package com.prem_choithani.generator.annotation;
 
 /**
  * Represents all supported JPA / Hibernate annotations

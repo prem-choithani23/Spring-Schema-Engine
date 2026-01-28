@@ -1,4 +1,4 @@
-package com.prem_choithani.annotation;
+package com.prem_choithani.generator.annotation;
 
 public class Attribute {
     private String name;

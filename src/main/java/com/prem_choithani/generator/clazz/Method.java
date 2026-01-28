@@ -1,6 +1,6 @@
-package com.prem_choithani.class_generator;
+package com.prem_choithani.generator.clazz;
 
-import com.prem_choithani.annotation.Annotation;
+import com.prem_choithani.generator.annotation.Annotation;
 
 
 import java.util.ArrayList;
